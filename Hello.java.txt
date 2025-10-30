@@ -1,0 +1,36 @@
+package com.example.demo;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
+
+import com.example.demo.dto.EmployeeDto;
+
+public class Hello {
+
+	public static void main(String[] args) {
+		int finalAmount;
+		int totalAmount;
+		int discountAmount;
+		Customer cu1 = new Customer("premium", 6, 100);
+		Customer cu2 = new Customer("non-premium", 7, 100);
+		if (cu1.getMembership().equals("premium") && cu1.getItemsNumber() > 5) {
+			discountAmount = 25%100;
+			totalAmount=cu1.getItemsNumber()*cu1.getItemCost();
+			finalAmount=totalAmount*discountAmount;
+			System.out.println(finalAmount);
+			
+		}
+		if (cu2.getMembership().equals("non-premium") && cu1.getItemsNumber() > 5) {
+			discountAmount = 10/100;
+			totalAmount=cu2.getItemsNumber()*cu2.getItemCost();
+			
+		}
+
+	}
+
+}
